@@ -1,0 +1,258 @@
+{
+  "world": "The Glass Harbour",
+  "genre": "Fantasy",
+  "setting": "Glass Harbour, a foggy coastal town.",
+  "entries": [
+    {
+      "id": "char_mira",
+      "type": "character",
+      "name": "Captain Mira Voss",
+      "aliases": [
+        "Mira",
+        "the Captain",
+        "Voss"
+      ],
+      "always": false,
+      "facts": [
+        "Captain Mira Voss is dead; she died at the Siege of Calder.",
+        "Captain Mira Voss was Tomas's sister.",
+        "Captain Mira Voss owned the silver compass."
+      ]
+    },
+    {
+      "id": "char_tomas",
+      "type": "character",
+      "name": "Tomas",
+      "aliases": [
+        "the ferryman"
+      ],
+      "always": false,
+      "facts": [
+        "Tomas is the ferryman of Glass Harbour.",
+        "Tomas is alive and is Mira's younger brother."
+      ]
+    },
+    {
+      "id": "char_elin",
+      "type": "character",
+      "name": "Elin",
+      "aliases": [
+        "the cartographer"
+      ],
+      "always": false,
+      "facts": [
+        "Elin is a young cartographer and is alive.",
+        "Elin cannot swim.",
+        "Elin carries the tide-map."
+      ]
+    },
+    {
+      "id": "char_hesper",
+      "type": "character",
+      "name": "Old Hesper",
+      "aliases": [
+        "Hesper",
+        "the bell-keeper"
+      ],
+      "always": false,
+      "facts": [
+        "Old Hesper is the blind bell-keeper of Glass Harbour.",
+        "Old Hesper rings the harbour bell."
+      ]
+    },
+    {
+      "id": "char_dray",
+      "type": "character",
+      "name": "Warden Dray",
+      "aliases": [
+        "Dray",
+        "the warden"
+      ],
+      "always": false,
+      "facts": [
+        "Warden Dray commands the harbour guard.",
+        "Warden Dray guards the harbour gates and distrusts strangers."
+      ]
+    },
+    {
+      "id": "char_pip",
+      "type": "character",
+      "name": "Pip",
+      "aliases": [
+        "the lamplighter's apprentice"
+      ],
+      "always": false,
+      "facts": [
+        "Pip is the young lamplighter's apprentice.",
+        "Pip is alive and knows every alley in the harbour."
+      ]
+    },
+    {
+      "id": "loc_harbour",
+      "type": "location",
+      "name": "Glass Harbour",
+      "aliases": [
+        "the harbour",
+        "the town"
+      ],
+      "always": false,
+      "facts": [
+        "Glass Harbour is a coastal town where the fog never lifts at night."
+      ]
+    },
+    {
+      "id": "loc_calder",
+      "type": "location",
+      "name": "Calder",
+      "aliases": [
+        "the ruined fort",
+        "the fort"
+      ],
+      "always": false,
+      "facts": [
+        "Calder is a ruined fort that floods at every high tide.",
+        "Calder is where the siege took place and where Mira died.",
+        "A vault lies beneath Calder."
+      ]
+    },
+    {
+      "id": "loc_market",
+      "type": "location",
+      "name": "The Salt Market",
+      "aliases": [
+        "the market"
+      ],
+      "always": false,
+      "facts": [
+        "The Salt Market is near the harbour gates and is open only by day."
+      ]
+    },
+    {
+      "id": "loc_tower",
+      "type": "location",
+      "name": "The Lantern Tower",
+      "aliases": [
+        "the lighthouse",
+        "the tower"
+      ],
+      "always": false,
+      "facts": [
+        "The Lantern Tower's lamp has been dark since the siege."
+      ]
+    },
+    {
+      "id": "loc_river",
+      "type": "location",
+      "name": "The Greywater",
+      "aliases": [
+        "the river"
+      ],
+      "always": false,
+      "facts": [
+        "The Greywater is a river of running water that flows through Glass Harbour."
+      ]
+    },
+    {
+      "id": "item_key",
+      "type": "item",
+      "name": "The iron key",
+      "aliases": [
+        "the key"
+      ],
+      "always": false,
+      "facts": [
+        "The iron key opens the vault beneath Calder.",
+        "The iron key is made of iron."
+      ]
+    },
+    {
+      "id": "item_compass",
+      "type": "item",
+      "name": "The silver compass",
+      "aliases": [
+        "the compass"
+      ],
+      "always": false,
+      "facts": [
+        "The silver compass always points toward Calder."
+      ]
+    },
+    {
+      "id": "item_map",
+      "type": "item",
+      "name": "The tide-map",
+      "aliases": [
+        "the map"
+      ],
+      "always": false,
+      "facts": [
+        "The tide-map shows the safe tide-paths to Calder."
+      ]
+    },
+    {
+      "id": "item_ferry",
+      "type": "item",
+      "name": "The ferry",
+      "aliases": [
+        "the ferry"
+      ],
+      "always": false,
+      "facts": [
+        "The ferry runs only between Glass Harbour and Calder.",
+        "Tomas pilots the ferry."
+      ]
+    },
+    {
+      "id": "item_bell",
+      "type": "item",
+      "name": "The harbour bell",
+      "aliases": [
+        "the bell"
+      ],
+      "always": false,
+      "facts": [
+        "The harbour bell hangs above the harbour gates."
+      ]
+    },
+    {
+      "id": "rule_iron",
+      "type": "rule",
+      "name": "Iron and running water",
+      "aliases": [],
+      "always": true,
+      "facts": [
+        "Iron cannot cross running water."
+      ]
+    },
+    {
+      "id": "rule_fire",
+      "type": "rule",
+      "name": "Fire and the ferry",
+      "aliases": [],
+      "always": true,
+      "facts": [
+        "No one may carry fire onto the ferry."
+      ]
+    },
+    {
+      "id": "rule_bell",
+      "type": "rule",
+      "name": "The dawn bell",
+      "aliases": [],
+      "always": true,
+      "facts": [
+        "The harbour bell rings only at dawn."
+      ]
+    },
+    {
+      "id": "rule_dead",
+      "type": "rule",
+      "name": "The dead",
+      "aliases": [],
+      "always": true,
+      "facts": [
+        "Dead characters stay dead and never return."
+      ]
+    }
+  ]
+}

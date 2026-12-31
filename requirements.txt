@@ -1,0 +1,22 @@
+# ============================================================
+#  AI Storytelling Assistant - Version 3 (Final) - ALL packages
+#  Install with:   python -m pip install -r requirements.txt
+#  Python: use 3.11 (3.12 also works). Do NOT use 3.13 or newer.
+# ============================================================
+
+# --- User interface ---
+streamlit>=1.40,<2
+
+# --- Talks to the local AI model (Ollama app must be installed separately) ---
+ollama>=0.4,<1
+
+# --- Memory (vector database + built-in MiniLM embedding model) ---
+chromadb>=1.0,<2
+onnxruntime>=1.17        # runs the embedding model (installed by chromadb too)
+numpy>=1.26              # maths for embeddings
+# IMPORTANT: newer tokenizers (0.22+) break ChromaDB's embedder
+# ("no attribute 'enable_truncation'"), so this version is pinned.
+tokenizers>=0.21,<0.22
+
+# --- Testing ---
+pytest>=8,<10

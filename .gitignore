@@ -1,0 +1,6 @@
+.venv/
+chroma_db/
+__pycache__/
+.pytest_cache/
+outputs/log_*.jsonl
+outputs/stories/
